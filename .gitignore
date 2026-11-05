@@ -8,17 +8,15 @@ cmake-build-*/
 *.dll
 *.exe
 .DS_Store
-.vscode/
 .idea/
 __pycache__/
 *.pyc
+temp_auto_push.bat
 
 # Local paper-artifact validation outputs
 artifacts/paper-minimal/
 
 # Local secrets and credentials
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -26,3 +24,7 @@ artifacts/paper-minimal/
 *.pfx
 credentials.json
 secrets.json
+.gitignore
+branch_structure.json
+config.bat
+node_modules
